@@ -30,3 +30,5 @@ D. (94) Calendar keeps reminding me about the meeting I have snoozed 14 times, a
 A (102 chars, no trailing period — subject-line style). Expected rank: 2,080
 entrants, paid top 10 (~0.48%); realistic expectation top ~3-15% if the turn lands,
 paid place unlikely. Fast entry per triage.
+
+- 修订记录（2026-12-17 晚）：main.py 已在本会话全新重写（新结构与注释措辞），102 字符句子原样保留。
